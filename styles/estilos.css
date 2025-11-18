@@ -1,0 +1,139 @@
+/*
+ * Hoja de Estilos para el EJEMPLO 1: "Comparte tus viajes"
+ */
+
+/* 1. Seleccionar un tipo de fuente default para los elementos de texto [cite: 50-52] */
+h1, h2, h3, h4, nav, footer {
+    font-family: "Trebuchet MS", "Lucida Grande", Tahoma, sans-serif;
+}
+
+/* 2. Aplicar un tipo de fuente, tamaño y color al cuerpo del documento en general [cite: 53-56] */
+body {
+    font-family: Georgia, Cambria, "Times New Roman", serif;
+    font-size: 100%;
+    background-color: rgb(33, 54, 66);
+}
+
+/* 3. Cambiar el color de fondo de la sección principal y el tamaño de los margenes [cite: 57-65] */
+main {
+    background-color: white;
+    margin-top: 1em;
+    margin-right: 4em;
+    margin-bottom: 1em;
+    margin-left: 4em;
+    padding: 0.5em;
+}
+
+/* 4. Cambiar los tamaños de fuente de los encabezados h1, h2 y h3 [cite: 66-77] */
+h1 {
+    font-size: 1.5rem;
+}
+h2 {
+    font-size: 0.75rem; /* Usado para "Nueva York - Central Park" y "Reseñas" */
+    border-bottom: solid 1pt rgb(153, 153, 153);
+    margin: 0 0 0.5em 0;
+}
+h3 {
+    font-size: 1em; /* Usado para "Descripción" y "Fotos relacionadas" */
+}
+
+/* 5. Modificar el tamaño de fuente de los párrafos, espacio de margenes y espaciado de letra [cite: 78-86] */
+p {
+    font-size: 1rem;
+    margin-top: 0em;
+    margin-right: 0em;
+    margin-bottom: 0.5em;
+    margin-left: 0em;
+    letter-spacing: 1px;
+}
+
+/* 6, 7, 8. Estilos de la barra de navegación (nav) [cite: 87-101] */
+nav {
+    font-size: 1.125rem;
+    background-color: rgb(61, 98, 113);
+    padding: 0.25em;
+    margin: 0em 4em 0em 4em; /* Extender la barra a los márgenes de header/footer */
+}
+nav ul li {
+    list-style: none;
+    display: inline;
+}
+nav a {
+    padding: 0.25em;
+}
+
+/* 9. Modificar la pseudo clase link, visited y hover de los enlaces [cite: 102-112] */
+a:link {
+    font-weight: bold;
+    color: rgb(71, 179, 215);
+}
+a:visited {
+    color: rgb(187, 120, 255);
+}
+a:hover {
+    background-color: rgb(255, 255, 204);
+}
+
+/* 10. Crear la clase título (Pie de foto y "Foto de Randy Connolly") [cite: 113-118] */
+.titulo {
+    font-size: 0.875rem;
+    color: #728896;
+    font-style: italic;
+}
+
+/* 11. Modificar los margenes de las figuras [cite: 119-122] */
+figure {
+    margin: 0.5em 0em 0.5em 0em;
+}
+
+/* 12. Cambiar el relleno y color de borde de las imágenes [cite: 123-126] */
+figure img {
+    padding: 0.25em;
+    border: solid 1.5px #999999;
+}
+
+/* * 13. Estilo del contenedor "Compartir" [cite: 127-135]
+ * Usamos el selector `figure + div` para el div que aparece justo después de <figure>.
+ */
+figure + div { 
+    margin: 0.25em 0em 2em 0em; 
+    padding: 0.5em; 
+    width: 500px; 
+    border: solid 1.5px #999999; 
+    border-radius: 4px; 
+    background: linear-gradient(gray, white); 
+}
+
+/* * 14. Estilo de los párrafos e imágenes dentro de "Compartir" [cite: 136-144]
+ * Usamos el mismo selector: `figure + div`
+ */
+figure + div p {
+    font-size: 70%; 
+    margin: 0; 
+}
+figure + div img {
+    padding: 0; 
+    border: 0; 
+}
+
+/* 15. Crear un estilo para el identificador revisiones (Reseñas) [cite: 145-152] */
+#revisiones {
+    margin-top: 1em;
+}
+#revisiones div {
+    border-bottom: dashed 1pt #999999; /* Línea punteada bajo cada reseña */
+    margin-bottom: 1.25em;
+    padding-bottom: 0.5em; /* Espacio para que la línea no esté pegada al texto */
+}
+/* Quitar la línea punteada del último div de reseña */
+#revisiones div:last-child {
+    border-bottom: none;
+}
+
+/* 16. Cambiar los estilos de la etiqueta header y footer [cite: 153-158] */
+header, footer {
+    color: white;
+    background-color: #3D6271;
+    margin: 0em 4em 0.5em 4em;
+    padding: 0.5em; /* Agregar padding al footer */
+}
